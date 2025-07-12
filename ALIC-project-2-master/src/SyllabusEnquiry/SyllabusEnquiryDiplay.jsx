@@ -357,16 +357,7 @@ const SyllabusEnquiryDisplay = () => {
       selector: (row) => row.city,
       sortable: true,
     },
-    {
-      name: "Created At",
-      selector: (row) => new Date(row.createdAt).toLocaleString(),
-      sortable: true,
-    },
-    {
-      name: "Updated At",
-      selector: (row) => new Date(row.updatedAt).toLocaleString(),
-      sortable: true,
-    },
+  
     {
       name: "Actions",
       cell: (row) => (
